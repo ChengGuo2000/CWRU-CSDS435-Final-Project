@@ -1,5 +1,4 @@
 # Recommending Text based on First Two Words
-Cheng Guo's CSDS 435 Final Project Codebase
 
 ## Install Dependencies
 - I used **numpy**, **pandas**, and **sentence_transformers** for data pre-processing, **scikit-learn** for training the clustering algorithms and compare results, **tqdm** for tracking progress, as well as **matplotlib** for visualizing results, where **numpy** requires version 1.26.4. 
