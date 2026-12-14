@@ -6,8 +6,12 @@ Cheng Guo's CSDS 435 Final Project Codebase
 - I listed those six packages in the file **requirements.txt**.
 - To install those packages, you can run `pip3 install -r requirements.txt`.
 
+## Dataset References
+- [UCI Sentiment Labelled Sentences](https://archive.ics.uci.edu/dataset/331/sentiment+labelled+sentences)
+- [Amazon Data Science Book Review](https://www.kaggle.com/datasets/vvorotnikov/amazon-data-science-book-reviews)
+
 ## Run the code for each dataset
-- I used a separate file for each of the two datasets, and you can find the commands for running them here.
+- I used a separate file for each of the two datasets, and you can find the commands for running them below.
 
 | Dataset | Command |
 | --------- | ------- |
@@ -17,23 +21,21 @@ Cheng Guo's CSDS 435 Final Project Codebase
 ## Outputs 
 - When running the code for each dataset, the printed output contains the following parts:
     - TF-IDF results
-        - Accuracy, Precision, Recall, F1 score, average recommmended sentence similarity for UCI dataset.
-        - MSE of recommended sentences and average recommmended sentence similarity for Book dataset.
-
+        - Accuracy, Precision, Recall, F1 score, average recommended sentence similarity for the UCI dataset.
+        - MSE of recommended sentences and average recommended sentence similarity for the Book dataset.
     - K-Means Clustering results
         - When K = 10
-            - Accuracy, Precision, Recall, F1 score, average recommmended sentence similarity for UCI dataset.
-            - MSE of recommended sentences and average recommmended sentence similarity for Book dataset.
+            - Accuracy, Precision, Recall, F1 score, average recommended sentence similarity for the UCI dataset.
+            - MSE of recommended sentences and average recommended sentence similarity for the Book dataset.
         - When K = 100
-            - Accuracy, Precision, Recall, F1 score, average recommmended sentence similarity for UCI dataset.
-            - MSE of recommended sentences and average recommmended sentence similarity for Book dataset.
-    
+            - Accuracy, Precision, Recall, F1 score, average recommended sentence similarity for the UCI dataset.
+            - MSE of recommended sentences and average recommended sentence similarity for the Book dataset.
     - Gaussian Mixture Model Clustering results
         - When n = 10
-            - Accuracy, Precision, Recall, F1 score, average recommmended sentence similarity for UCI dataset.
-            - MSE of recommended sentences and average recommmended sentence similarity for Book dataset.
+            - Accuracy, Precision, Recall, F1 score, average recommended sentence similarity for the UCI dataset.
+            - MSE of recommended sentences and average recommended sentence similarity for the Book dataset.
         - When n = 100
-            - Accuracy, Precision, Recall, F1 score, average recommmended sentence similarity for UCI dataset.
-            - MSE of recommended sentences and average recommmended sentence similarity for Book dataset.
+            - Accuracy, Precision, Recall, F1 score, average recommended sentence similarity for the UCI dataset.
+            - MSE of recommended sentences and average recommended sentence similarity for the Book dataset.
 
-- The `plots` folder contains all the plots produced from my code. For the UCI Sentiment Labelled Sentences dataset, there are 5 confusion matrix. For the Amazon Data Science Book Review dataset, there are 5 residual plot. Both of these 5 plots contains one for TF-IDF, two for K-means clustering, and two for Gaussian Mixture Model clustering. Additionaly, there are 4 scatter plot for each datasets on the clustering results. 
+- The `plots` folder contains all the plots produced from my code. For the UCI Sentiment Labelled Sentences dataset, there are 5 confusion matrices. For the Amazon Data Science Book Review dataset, there are 5 residual plots. All of these 5 plots contain one for TF-IDF, two for K-means clustering, and two for Gaussian Mixture Model clustering. Additionally, there are 4 scatter plots for each dataset on the clustering results. 
