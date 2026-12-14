@@ -1,0 +1,6 @@
+numpy<2
+pandas
+tqdm
+matplotlib
+sentence_transformers
+scikit-learn
